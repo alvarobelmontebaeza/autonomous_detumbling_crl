@@ -6,7 +6,7 @@ from typing import TYPE_CHECKING
 from isaaclab.managers import SceneEntityCfg
 
 if TYPE_CHECKING:
-    from constrained_rl_isaaclab.envs import ConstrainedRlEnv
+    from autonomous_detumbling_crl.envs import ConstrainedRlEnv
 
 def body_lin_velocity(
     env: ConstrainedRlEnv,

@@ -13,8 +13,8 @@ import torch
 import torch.nn.functional as F
 from isaaclab.assets import Articulation, RigidObject
 from isaaclab.sensors import ContactSensor
-from constrained_rl_isaaclab.envs import ConstrainedRlEnv, ConstrainedRlEnvCfg
-from constrained_rl_isaaclab.modules import ConstraintManager
+from autonomous_detumbling_crl.envs import ConstrainedRlEnv, ConstrainedRlEnvCfg
+from autonomous_detumbling_crl.modules import ConstraintManager
 from isaaclab.sim.spawners.from_files import GroundPlaneCfg, spawn_ground_plane
 from isaaclab.utils.math import quat_apply, subtract_frame_transforms, quat_error_magnitude, quat_from_euler_xyz, quat_conjugate
 

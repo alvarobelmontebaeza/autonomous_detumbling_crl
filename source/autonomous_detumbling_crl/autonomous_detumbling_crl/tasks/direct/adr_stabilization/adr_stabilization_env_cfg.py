@@ -6,7 +6,7 @@
 import isaaclab.envs.mdp as mdp
 import isaaclab.sim as sim_utils
 from isaaclab.assets import ArticulationCfg, RigidObjectCfg
-from constrained_rl_isaaclab.envs import ConstrainedRlEnv, ConstrainedRlEnvCfg
+from autonomous_detumbling_crl.envs import ConstrainedRlEnv, ConstrainedRlEnvCfg
 from isaaclab.scene import InteractiveSceneCfg
 from isaaclab.sim import SimulationCfg
 from isaaclab.utils import configclass
@@ -16,11 +16,11 @@ from isaaclab.managers import SceneEntityCfg
 
 
 # For constraints
-from constrained_rl_isaaclab.modules.constraint_term_cfg import ConstraintTermCfg as CstrTerm
-from constrained_rl_isaaclab.tasks.direct.adr_stabilization.constraints import constraints as cstr_funcs
-from constrained_rl_isaaclab.modules import curriculums as curr_funcs
+from autonomous_detumbling_crl.modules.constraint_term_cfg import ConstraintTermCfg as CstrTerm
+from autonomous_detumbling_crl.tasks.direct.adr_stabilization.constraints import constraints as cstr_funcs
+from autonomous_detumbling_crl.modules import curriculums as curr_funcs
 
-from constrained_rl_isaaclab.assets.adr import KINOVA_BIMANUAL_CFG
+from autonomous_detumbling_crl.assets.adr import KINOVA_BIMANUAL_CFG
 
 @configclass
 class EventCfg:
@@ -162,7 +162,7 @@ class AdrStabilizationEnvCfg(ConstrainedRlEnvCfg):
     target_cfg = RigidObjectCfg(
         prim_path="/World/envs/env_.*/Target",
         spawn=sim_utils.UsdFileCfg(
-            usd_path=f"/home/alvaro/autonomous_detumbling_crl/source/constrained_rl_isaaclab/constrained_rl_isaaclab/assets/data/target_satellite.usd",
+            usd_path=f"/home/alvaro/autonomous_detumbling_crl/source/autonomous_detumbling_crl/autonomous_detumbling_crl/assets/data/target_satellite.usd",
             activate_contact_sensors=True,
             rigid_props=sim_utils.RigidBodyPropertiesCfg(
                 kinematic_enabled=False,

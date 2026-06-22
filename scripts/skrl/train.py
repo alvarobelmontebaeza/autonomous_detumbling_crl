@@ -111,7 +111,7 @@ from isaaclab_rl.skrl import SkrlVecEnvWrapper
 import isaaclab_tasks  # noqa: F401
 from isaaclab_tasks.utils.hydra import hydra_task_config
 
-import constrained_rl_isaaclab.tasks  # noqa: F401
+import autonomous_detumbling_crl.tasks  # noqa: F401
 
 # config shortcuts
 if args_cli.agent is None:

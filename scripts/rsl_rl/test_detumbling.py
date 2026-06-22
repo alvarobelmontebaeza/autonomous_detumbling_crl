@@ -83,7 +83,7 @@ from isaaclab.utils.math import euler_xyz_from_quat
 from isaaclab_tasks.utils.hydra import hydra_task_config
 from rsl_rl.runners import DistillationRunner, OnPolicyRunner
 
-from constrained_rl_isaaclab.algorithms import CaTOnPolicyRunner, RslRlCatVecEnvWrapper
+from autonomous_detumbling_crl.algorithms import CaTOnPolicyRunner, RslRlCatVecEnvWrapper
 
 import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation

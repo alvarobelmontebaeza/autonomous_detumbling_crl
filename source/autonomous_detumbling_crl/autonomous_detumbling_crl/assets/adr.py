@@ -6,7 +6,7 @@ from isaaclab.utils.assets import ISAACLAB_NUCLEUS_DIR
 
 KINOVA_BIMANUAL_CFG = ArticulationCfg(
     spawn=sim_utils.UsdFileCfg(
-        usd_path=f"/home/alvaro/autonomous_detumbling_crl/source/constrained_rl_isaaclab/constrained_rl_isaaclab/assets/data/ADR.usd",
+        usd_path=f"/home/alvaro/autonomous_detumbling_crl/source/autonomous_detumbling_crl/autonomous_detumbling_crl/assets/data/ADR.usd",
         activate_contact_sensors=True,
         rigid_props=sim_utils.RigidBodyPropertiesCfg(
             disable_gravity=False,

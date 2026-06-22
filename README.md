@@ -6,7 +6,7 @@ This repository implements constrained reinforcement learning for **autonomous s
 
 Constraints are enforced via the **CaT (Constraints as Terminations)** algorithm, which converts constraint violations into probabilistic episode terminations. This allows the policy to learn safe behaviors without negative rewards, keeping the reward function fully positive.
 
-This is a focused extract of the broader `constrained_rl_isaaclab` project, containing only the detumbling (`adr_stabilization`) task and the infrastructure required to run it.
+This is a focused extract of the broader `autonomous_detumbling_crl` project, containing only the detumbling (`adr_stabilization`) task and the infrastructure required to run it.
 
 **Keywords:** constrained reinforcement learning, satellite detumbling, space robotics, CaT, Isaac Lab, bimanual manipulation
 
@@ -45,7 +45,7 @@ autonomous_detumbling_crl/
 │       ├── train_cat.py          # Train with CaT (uses CaTOnPolicyRunner)
 │       ├── play_cat.py           # Visualize a trained policy
 │       └── test_detumbling.py    # Evaluation for the stabilization task
-└── source/constrained_rl_isaaclab/constrained_rl_isaaclab/
+└── source/autonomous_detumbling_crl/autonomous_detumbling_crl/
     ├── algorithms/
     │   ├── cat_on_policy_runner.py   # CaT training runner (extends RSL-RL)
     │   └── rsl_rl_cat_vecenv_wrapper.py
@@ -78,7 +78,7 @@ autonomous_detumbling_crl/
 2. Install the package in editable mode:
 
     ```bash
-    python -m pip install -e source/constrained_rl_isaaclab
+    python -m pip install -e source/autonomous_detumbling_crl
     ```
 
 3. Verify the installation by listing available environments:

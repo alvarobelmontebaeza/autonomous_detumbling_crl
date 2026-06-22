@@ -4,7 +4,7 @@ from tensordict import TensorDict
 
 from rsl_rl.env import VecEnv
 
-from constrained_rl_isaaclab.envs import ConstrainedRlEnv
+from autonomous_detumbling_crl.envs import ConstrainedRlEnv
 from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper
 
 class RslRlCatVecEnvWrapper(RslRlVecEnvWrapper):

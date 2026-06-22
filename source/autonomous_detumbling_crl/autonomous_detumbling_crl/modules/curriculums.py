@@ -14,7 +14,7 @@ from isaaclab.assets import Articulation
 from isaaclab.terrains import TerrainImporter
 
 if TYPE_CHECKING:
-    from constrained_rl_isaaclab.envs import ConstrainedRlEnv
+    from autonomous_detumbling_crl.envs import ConstrainedRlEnv
 
 
 def modify_constraint_p(

@@ -72,13 +72,13 @@ from isaaclab.utils.dict import print_dict
 from isaaclab.utils.pretrained_checkpoint import get_published_pretrained_checkpoint
 
 from isaaclab_rl.rsl_rl import RslRlBaseRunnerCfg, export_policy_as_jit, export_policy_as_onnx
-from constrained_rl_isaaclab.algorithms import RslRlCatVecEnvWrapper, CaTOnPolicyRunner
+from autonomous_detumbling_crl.algorithms import RslRlCatVecEnvWrapper, CaTOnPolicyRunner
 
 import isaaclab_tasks  # noqa: F401
 from isaaclab_tasks.utils import get_checkpoint_path
 from isaaclab_tasks.utils.hydra import hydra_task_config
 
-import constrained_rl_isaaclab.tasks  # noqa: F401
+import autonomous_detumbling_crl.tasks  # noqa: F401
 
 
 @hydra_task_config(args_cli.task, args_cli.agent)
